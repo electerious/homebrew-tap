@@ -35,7 +35,7 @@ jobs:
           brew trust --cask electerious/tap/letra
 
       - name: Check Homebrew style
-        run: brew style Formula/aufgabe.rb Formula/safari.rb Casks/letra.rb
+        run: brew style Formula/aufgabe.rb Formula/jira.rb Formula/safari.rb Casks/letra.rb
 
       - name: Audit tap
         run: brew audit --strict --online --tap=electerious/tap
@@ -47,6 +47,11 @@ jobs:
         run: |
           brew install --build-from-source electerious/tap/aufgabe
           brew test electerious/tap/aufgabe
+
+      - name: Install and test Jira
+        run: |
+          brew install --build-from-source electerious/tap/jira
+          brew test electerious/tap/jira
 
       - name: Install and test Safari
         run: |
