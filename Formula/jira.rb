@@ -1,8 +1,8 @@
 class Jira < Formula
   desc "Search, inspect, and open Jira issues from the command-line"
   homepage "https://github.com/electerious/jira"
-  url "https://github.com/electerious/jira/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "f4bc311b3a768b3fde7bfc26eb08c5cb168e4d6defccc4e7c5973a42860ccae9"
+  url "https://github.com/electerious/jira/archive/refs/tags/v1.0.1.tar.gz"
+  sha256 "4afc15e1d5df2643a48602f7abe5c145c4a9737a23695146760495317dd72206"
   license "MIT"
 
   depends_on "jq"

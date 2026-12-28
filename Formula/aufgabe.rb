@@ -1,8 +1,8 @@
 class Aufgabe < Formula
   desc "Daily task logging made simple"
   homepage "https://github.com/electerious/aufgabe"
-  url "https://github.com/electerious/aufgabe/archive/refs/tags/v2.1.0.tar.gz"
-  sha256 "0ebe29dd86671972ad47dd37680332b286ca7e911ce1e5153dfff9d20e5c1ed6"
+  url "https://github.com/electerious/aufgabe/archive/refs/tags/v2.1.1.tar.gz"
+  sha256 "d4d36f28d40186d85cc0901181ceebbffae31b046fc8b175cc9715931af83670"
   license "MIT"
 
   def install
